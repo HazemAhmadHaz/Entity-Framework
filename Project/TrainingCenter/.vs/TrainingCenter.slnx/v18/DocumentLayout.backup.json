@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\EF\\Module 5 - Connect to DB\\01 Tables vs Entities Mapping\\Project\\TrainingCenter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D3E2E97-5FC3-B76F-69C1-7E8E24E7D27A}|TrainingCenter\\TrainingCenter.csproj|d:\\ef\\module 5 - connect to db\\01 tables vs entities mapping\\project\\trainingcenter\\trainingcenter\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D3E2E97-5FC3-B76F-69C1-7E8E24E7D27A}|TrainingCenter\\TrainingCenter.csproj|solutionrelative:trainingcenter\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D3E2E97-5FC3-B76F-69C1-7E8E24E7D27A}|TrainingCenter\\TrainingCenter.csproj|d:\\ef\\module 5 - connect to db\\01 tables vs entities mapping\\project\\trainingcenter\\trainingcenter\\entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D3E2E97-5FC3-B76F-69C1-7E8E24E7D27A}|TrainingCenter\\TrainingCenter.csproj|solutionrelative:trainingcenter\\entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D3E2E97-5FC3-B76F-69C1-7E8E24E7D27A}|TrainingCenter\\TrainingCenter.csproj|d:\\ef\\module 5 - connect to db\\01 tables vs entities mapping\\project\\trainingcenter\\trainingcenter\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D3E2E97-5FC3-B76F-69C1-7E8E24E7D27A}|TrainingCenter\\TrainingCenter.csproj|solutionrelative:trainingcenter\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\EF\\Module 5 - Connect to DB\\01 Tables vs Entities Mapping\\Project\\TrainingCenter\\TrainingCenter\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "TrainingCenter\\Entities\\Course.cs",
+              "ToolTip": "D:\\EF\\Module 5 - Connect to DB\\01 Tables vs Entities Mapping\\Project\\TrainingCenter\\TrainingCenter\\Entities\\Course.cs",
+              "RelativeToolTip": "TrainingCenter\\Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:19:26.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "D:\\EF\\Module 5 - Connect to DB\\01 Tables vs Entities Mapping\\Project\\TrainingCenter\\TrainingCenter\\Entities\\Enrollment.cs",
+              "RelativeDocumentMoniker": "TrainingCenter\\Entities\\Enrollment.cs",
+              "ToolTip": "D:\\EF\\Module 5 - Connect to DB\\01 Tables vs Entities Mapping\\Project\\TrainingCenter\\TrainingCenter\\Entities\\Enrollment.cs",
+              "RelativeToolTip": "TrainingCenter\\Entities\\Enrollment.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAIBDwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:19:16.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\EF\\Module 5 - Connect to DB\\01 Tables vs Entities Mapping\\Project\\TrainingCenter\\TrainingCenter\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "TrainingCenter\\Entities\\Student.cs",
+              "ToolTip": "D:\\EF\\Module 5 - Connect to DB\\01 Tables vs Entities Mapping\\Project\\TrainingCenter\\TrainingCenter\\Entities\\Student.cs",
+              "RelativeToolTip": "TrainingCenter\\Entities\\Student.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAA8wGMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:17:37.038Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
